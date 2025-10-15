@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #1c1c1c;
+    color: #fff;
+    line-height: 1.6;
+}
+
+header {
+    background: #2c2c2c;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-weight: 700;
+    color: #fff;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ccc;
+}
+.section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 100vh;
+    padding: 0 60px;
+    gap: 40px;
+}
+
+.section.reverse {
+    flex-direction: row-reverse;
+}
+
+.section.reverse {
+    flex-direction: row-reverse;
+}
+
+.image {
+    flex: 1;
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-start;
+    margin: 0;
+}
+
+.section.reverse .image {
+    justify-content: flex-end;
+}
+
+.image img {
+    width: 100%;
+    height: 90vh;
+    object-fit: cover;
+    border-radius: 0; 
+}
+
+.content {
+    flex: 1;
+    padding: 40px;
+}
+
+h1 {
+    font-size: 64px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    margin: 15px 0;
+    font-size: 22px;
+}
+
+p {
+    margin-bottom: 15px;
+    color: #ddd;
+}
+
+.columns {
+    display: flex;
+    gap: 40px;
+}
+
+.page {
+    display: block;
+    margin-top: 40px;
+    font-size: 12px;
+    color: #aaa;
+}
+
+.contacts {
+    margin: 20px 0;
+    list-style: none;
+}
+
+.contacts li {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    outline: none;
+}
+
+.contact-form button {
+    padding: 12px;
+    border: none;
+    background: #fff;
+    color: #1c1c1c;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #ccc;
+}
+.feedback {
+    background: #2c2c2c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.feedback .full-width {
+    max-width: 600px;
+    text-align: center;
+}
+
+.feedback h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.feedback p {
+    margin-bottom: 25px;
+    color: #ccc;
+}
+.highlight {
+  color: #ff69b4 !important;
+  text-shadow: 0 0 10px #ff69b4;
+}
